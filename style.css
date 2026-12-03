@@ -1,0 +1,336 @@
+ ,/* ========================================= */
+/* UGANDA LIGHTS AND CAMERA UGANDA */
+/* ONE EXTERNAL CSS FOR ALL PAGES */
+/* Home - About - Services - Contact */
+/* ========================================= */
+
+/* BACKGROUND IMAGE FOR ALL PAGES */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-image: url('cam3.jpg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  text-align: center;
+  /* Space for fixed top bar so content is not hidden */
+  padding-top: 0px;
+  height: 100%;
+}
+
+/* ========================================= */
+/* TOP BAR - LOGO + HEADER + NAV ALL REMAIN */
+/* ========================================= */
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+.top-fixed {
+  position: fixed;
+  padding-top: 0;
+  top: 0;
+  left: 0;
+  width: 100%;
+  margin-top: 0;
+  z-index: 0;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* LOGO */
+.logo-area {
+  background: linear-gradient(90deg, #ff8c00, #ffcc00);
+  padding: 0;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid white;
+  display: block;
+  margin: 0 auto;
+}
+
+/* HEADER */
+header {
+  background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
+  color: white;
+  padding: 10px 10px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 22px;
+  color: white;
+}
+
+.motto {
+  color: #ffcc00;
+  font-weight: bold;
+  font-size: 15px;
+  margin: 3px 0 0 0;
+}
+
+/* NAV BAR - RIGHT AFTER HEADER */
+nav {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  background: white;
+  border-bottom: 3px solid #ff8c00;
+  padding: 8px;
+  max-width: 100%;
+  margin: 0;
+  border-radius: 0;
+}
+
+nav a {
+  flex: 1;
+  text-align: center;
+  color: #222;
+  background: #fff3e0;
+  border: 2px solid #ff8c00;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  padding: 10px 5px;
+  font-size: 15px;
+}
+
+nav a:hover {
+  background: #ff8c00;
+  color: white;
+}
+
+/* MAIN CARDS */
+.card, .main-article, article {
+  background: rgba(255, 255, 255, 0.92);
+  max-width: 600px;
+  margin: 15px auto;
+  padding: 20px;
+  border-radius: 15px;
+  text-align: left;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+.cardc{
+  background:rgba(2, 239, 124, 0.92) ;
+  max-width: 400px;
+  margin: 10px auto;
+  padding: 15px;
+  text-align: center;
+  box-shadow: #FF9800;
+}
+
+/* ABOUT PAGE */
+.about-box {
+  padding: 20px;
+  border-radius: 15px;
+  margin: 15px 0;
+  text-align: left;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border: 1px solid #eee;
+}
+
+.about-box h2 {
+  margin: 0 0 10px 0;
+  font-size: 22px;
+  color: #1a3a4a;
+  font-weight: bold;
+}
+
+.about-box p {
+  margin: 5px 0 10px 0;
+  color: #222;
+  font-size: 16px;
+}
+
+/* PRODUCT CARDS */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 12px;
+  margin: 15px 0;
+}
+
+.product-card {
+  background: white;
+  border-radius: 10px;
+  overflow: hidden;
+  text-align: center;
+  padding-bottom: 10px;
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+.product-card img {
+  width: 100%;
+  height: 110px;
+  object-fit: cover;
+}
+
+.product-name {
+  font-weight: bold;
+  font-size: 13px;
+  margin: 8px 5px 0 5px;
+  color: #222;
+}
+
+/* CONTACT PAGE */
+.contact-intro {
+  text-align: center;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.contact-box {
+  padding: 20px;
+  border-radius: 15px;
+  margin: 15px 0;
+  text-align: left;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border: 1px solid #eee;
+}
+
+.contact-box h3 {
+  margin: 0 0 10px 0;
+  font-size: 22px;
+  color: #1a3a4a;
+  font-weight: bold;
+}
+
+.contact-box p {
+  margin: 5px 0 10px 0;
+  color: #222;
+  font-size: 16px;
+}
+
+.contact-box a {
+  display: inline-block;
+  background: #1a3a4a;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 20px;
+  text-decoration: none;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* SERVICES PAGE */
+.service-box {
+  padding: 20px;
+  border-radius: 15px;
+  margin: 15px 0;
+  text-align: left;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border: 1px solid #eee;
+}
+
+.service-box h2 {
+  margin: 0 0 10px 0;
+  font-size: 22px;
+  color: #1a3a4a;
+  font-weight: bold;
+}
+
+.service-box p {
+  margin: 5px 0 10px 0;
+  color: #222;
+  font-size: 16px;
+}
+
+/* BUTTONS */
+.buttons-area, .buttons {
+  max-width: 600px;
+  margin: 0 auto 20px auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 0 15px;
+}
+.contact-box {
+  padding: 20px;
+  border-radius: 15px;
+  margin: 15px 0;
+  text-align: left;
+  background: white;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  border: 1px solid #eee;
+}
+
+.contact-box h2 {
+  margin: 0 0 10px 0;
+  font-size: 22px;
+  color: #1a3a4a;
+  font-weight: bold;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+.form-group input, .form-group textarea {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.form-group textarea {
+  height: 150px;
+  resize: vertical;
+  text-shadow: #128C7E;
+  color: cyan;
+}
+
+.btn-submit {
+  background: linear-gradient(90deg, #25D366, #128C7E);
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.btn-submit:hover {
+  background: linear-gradient(90deg, #128C7E, #25D366);
+}
+
+.btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 13px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  color: white;
+}
+
+.btn-about { background: linear-gradient(90deg, #222, #555); }
+.btn-whatsapp { background: linear-gradient(90deg, #25D366, #128C7E); }
+.btn-call { background: linear-gradient(90deg, #FF9800, #FF5722); }
+.btn-tiktok { background: linear-gradient(90deg, #000, #333); }
+
+.icon {
+  width: 24px;
+  height: 24px;
+}
+
+/* MOBILE - keep top bar compact */
+@media (max-width: 600px) {
+  body { padding-top: 252px; }
+  .grid { grid-template-columns: 1fr 1fr; }
+  header h1 { font-size: 19px; }
+  nav a { font-size: 14px; padding: 9px 3px; }
+}
