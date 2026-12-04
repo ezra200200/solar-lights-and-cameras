@@ -59,7 +59,7 @@ box-sizing: border-box;
 header {
   background: linear-gradient(90deg, #0f2027, #203a43, #2c5364);
   color: white;
-  padding: 20px 200px;
+  padding: 10px 20px;
 }
 
 header h1 {
